@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Coffee Page</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    .top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      padding: 40px 5%;
+      min-height: 50vh;
+    }
+
+    .left {
+      flex: 1 1 400px;
+      padding: 20px;
+    }
+
+    .left h1 {
+      font-family: Georgia, 'Times New Roman', Times, serif;
+      font-size: 2.5rem;
+      color: #5d3a3a;
+      margin-bottom: 20px;
+    }
+
+    .left p {
+      font-size: 1rem;
+      padding-top: 10px;
+      line-height: 1.6;
+    }
+
+    .left button {
+      background-color: rgb(145, 105, 6);
+      border: none;
+      border-radius: 20px;
+      width: 150px;
+      height: 50px;
+      color: #f0f8ff;
+      margin-top: 20px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .left button:hover {
+      background-color: #a8740b;
+    }
+
+    .right {
+      flex: 1 1 300px;
+      position: relative;
+      padding: 20px;
+    }
+
+    .cup1 {
+      width: 100%;
+      border-radius: 60%;
+    }
+
+    .cup2 {
+      position: absolute;
+      width: 50%;
+      border-radius: 50%;
+      top: 50%;
+      left: -20%;
+      transform: translateY(-50%);
+    }
+
+    .middle {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      align-items: center;
+      background-color: rgb(243, 219, 190);
+      border-radius: 30px;
+      margin: 40px auto;
+      padding: 20px;
+      max-width: 1000px;
+      text-align: center;
+      color: #5d3a3a;
+    }
+
+    .middle > div {
+      flex: 1 1 200px;
+      margin: 10px;
+    }
+
+    .middle i {
+      font-size: 2rem;
+    }
+
+    .middle h2 {
+      padding-top: 10px;
+      font-size: 1.8rem;
+    }
+
+    .bottom {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      background-color: rgb(52, 40, 40);
+      padding: 60px 5%;
+      gap: 20px;
+    }
+
+    .bottom div {
+      text-align: center;
+      max-width: 180px;
+    }
+
+    .bottom img {
+      width: 100%;
+      height: auto;
+      border-radius: 20px;
+    }
+
+    .bottom p {
+      color: aliceblue;
+      margin-top: 10px;
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 768px) {
+      .top {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .right {
+        margin-top: 30px;
+      }
+
+      .cup2 {
+        display: none;
+      }
+
+      .middle {
+        flex-direction: column;
+        margin: 20px 10px;
+        padding: 20px 10px;
+      }
+
+      .bottom {
+        flex-direction: column;
+        align-items: center;
+        padding: 40px 20px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .left h1 {
+        font-size: 2rem;
+      }
+
+      .left p {
+        font-size: 0.95rem;
+      }
+
+      .middle h2 {
+        font-size: 1.5rem;
+      }
+
+      .middle i {
+        font-size: 1.5rem;
+      }
+
+      .left button {
+        width: 120px;
+        height: 45px;
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="top">
+    <div class="left">
+      <h1>Your coffee<br>Your vibe<br>Your energy</h1>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum laboriosam illo recusandae tempore magni
+        exercitationem cupid temporibus sequi, reprehen</p>
+      <button>Explore</button>
+    </div>
+    <div class="right">
+      <img class="cup1" src="coffee1.jpg" alt="Coffee Cup 1" />
+      <img class="cup2" src="coffee2.jpg" alt="Coffee Cup 2" />
+    </div>
+  </div>
+
+  <div class="middle">
+    <div>
+      <i class="bi bi-cup-hot"></i>
+      <h2>190+</h2>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    </div>
+    <div>
+      <i class="bi bi-cup-hot"></i>
+      <h2>123k</h2>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    </div>
+    <div>
+      <i class="bi bi-cup-hot"></i>
+      <h2>58</h2>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    </div>
+  </div>
+
+  <div class="bottom">
+    <div class="b1">
+      <img src="coffee bean.jpg" alt="Coffee Bean" />
+      <p>qytftsdfhfuyafsdyh</p>
+    </div>
+    <div class="b2">
+      <img src="cup1.jpg" alt="Cup 1" />
+      <p>qytftsdfhfuyafsdyh</p>
+    </div>
+    <div class="b3">
+      <img src="cup2.jpg" alt="Cup 2" />
+      <p>qytftsdfhfuyafsdyh</p>
+    </div>
+    <div class="b4">
+      <img src="cup3.jpg" alt="Cup 3" />
+      <p>qytftsdfhfuyafsdyh</p>
+    </div>
+    <div class="b5">
+      <img src="cup4.jpg" alt="Cup 4" />
+      <p>qytftsdfhfuyafsdyh</p>
+    </div>
+  </div>
+</body>
+
+</html>
